@@ -54,3 +54,14 @@ html {
 }
 button { cursor: url(nanaslug.png), auto;
 }
+button {background-color:bisque;
+border:none;
+color:#8cbc49
+padding:15px 32px;
+text-align:center;
+text-decoration:none;
+display:inline-block;
+font-size:16px;
+margin:4px 2px;
+cursor:url(nanaslug.png);
+}
