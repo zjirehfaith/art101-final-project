@@ -66,18 +66,7 @@ $("#question5").text('What / Where Is Your Favorite Study Spot?');
 });
 
 
-$("#mchenry, #sne, #dininghall, #nature, #page-smith, #empty-class, #no-study, #apt,#cafe, #off-campus").click( function(){
-const college=$(this).attr("college");
-   collegeScores[college]=collegeScores[college]+1;
-   console.log(college);
-$("#question05-options").show();
-$("#question04-options").hide();
-$("#question4").hide();
-$("#question5").text('What / Where Is Your Favorite Study Spot?');
-
-});
-
-$("#video-games, #nothing, #with-friends, #mold, #noisy-dorm, #thoughts-existence, #going-out, #situation, #greening-out, #homework").click( function(){
+$("#mchenry, #sne, #dininghall, #nature, #page-smith, #empty-class, #no-study, #apt, #cafe, #off-campus").click( function(){
 const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
@@ -85,6 +74,16 @@ $("#question06-options").show();
 $("#question05-options").hide();
 $("#question5").hide();
 $("#question6").text('What Keeps You Up At Night?');
+
+});
+
+$("#video-games, #nothing, #with-friends, #mold, #noisy-dorm, #thoughts-existence, #going-out, #situation, #greening-out, #homework").click( function(){
+const college=$(this).attr("college");
+   collegeScores[college]=collegeScores[college]+1;
+   console.log(college);
+$("#").show();
+$("#question06-options").hide();
+$("#question6").hide();
 
 });
 
