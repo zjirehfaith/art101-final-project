@@ -174,3 +174,9 @@ button {
 #college9 {
     display: none;
 }
+
+html {
+    cursor: url(nanaslug.png), auto;
+}
+button { cursor: url(nanaslug.png), auto;
+}
