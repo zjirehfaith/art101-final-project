@@ -12,11 +12,12 @@ body {
 
 
 h1 {text-align: center;
-    font-family: Marker Felt, fantasy;}
+    font-family: Marker Felt, fantasy;
+}
 
-button{
+button {
     background: #8cbc49;
-    font: inherit;
+    font-family: Marker Felt, fantasy;
     color: #4c6726;
     font-size: 50px;
     border-radius: 20px;
@@ -39,12 +40,137 @@ button{
     border: 1px solid #ccc;
     background: #f7f7f5;}
 
-#question01-options { display: none; }
+#question01-options {
+    margin: 24px;
+    font-family: Marker Felt, fantasy;
+    display: none;
+    align-items: center;
+}
 
-#question02-options { display: none; }
+#question1 {
+    font-family: Marker Felt, fantasy;
+    text-align: center;
+    font-size: 150px;
+    margin-top: 50px;
+    font-weight: bold;
+}
 
-#question03-options { display: none; }
+#question02-options {
+    display: none;
+    margin: 24px;
+    font-family: Marker Felt, fantasy;
+    display: none;
+    align-items: center;
+}
 
-#question04-options { display: none; }
+#question2 {
+    font-family: Marker Felt, fantasy;
+    text-align: center;
+    font-size: 150px;
+    margin-top: 50px;
+    font-weight: bold;
+}
 
-#question05-options { display: none; }
+#question03-options {
+    display: none;
+    margin: 24px;
+    font-family: Marker Felt, fantasy;
+    display: none;
+    align-items: center;
+}
+
+#question3 {
+    font-family: Marker Felt, fantasy;
+    text-align: center;
+    font-size: 150px;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+#question04-options {
+    display: none;
+    margin: 24px;
+    font-family: Marker Felt, fantasy;
+    display: none;
+    align-items: center;
+}
+
+#question4 {
+    font-family: Marker Felt, fantasy;
+    text-align: center;
+    font-size: 150px;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+#question05-options {
+    display: none;
+    margin: 24px;
+    font-family: Marker Felt, fantasy;
+    display: none;
+    align-items: center;
+}
+
+#question5 {
+    font-family: Marker Felt, fantasy;
+    text-align: center;
+    font-size: 150px;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+#question06-options {
+    display: none;
+    margin: 24px;
+    font-family: Marker Felt, fantasy;
+    display: none;
+    align-items: center;
+}
+
+#question6 {
+    font-family: Marker Felt, fantasy;
+    text-align: center;
+    font-size: 150px;
+    margin-top: 50px;
+    font-weight: bold;
+}
+
+#college0 {
+    display: none;
+}
+
+#college1 {
+    display: none;
+}
+
+#college2 {
+    display: none;
+}
+
+#college3 {
+    display: none;
+}
+
+#college4 {
+    display: none;
+}
+
+#college5 {
+    display: none;
+}
+
+#college6 {
+    display: none;
+}
+
+#college7 {
+    display: none;
+}
+
+#college8 {
+    display: none;
+}
+
+#college9 {
+    display: none;
+}
