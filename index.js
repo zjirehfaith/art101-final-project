@@ -16,7 +16,7 @@ $("#question1").text('How Do you Spend The Weekend?');
 
 
 
-$("#party, #chill, #movies, #doomscroll").click( function(e){
+$("#party, #chill, #movies, #doomscroll, #tv-home, #shop, #beach, #boardwalk, #bake, #downtown").click( function(e){
     const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
@@ -30,7 +30,7 @@ $("#question2").text('Whats Your Favorite Campus Hangout Spot?');
 
 
 
-$("#squiggle, #koipond, #eastfield, #oakes, #nets, #dorm").click( function(){
+$("#squiggle, #koipond, #eastfield, #oakes, #nets, #dorm, #porter-meadow, #floor-lounge, #library, #quarry-plaza").click( function(){
 const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
@@ -42,7 +42,7 @@ $("#question3").text('Whats Your Favorite / Go-To Dining Hall / Food Spot?');
 });
 
 
-$("#rcc-oakes, #oakes-cafe, #porter-kresge, #owl, #crown-merill, #banana-joe, #jrl-c9, #cowell-stevenson, #iveta").click( function(){
+$("#rcc-oakes, #oakes-cafe, #porter-kresge, #owl, #crown-merill, #banana-joe, #jrl-c9, #cowell-stevenson, #iveta, #truck-doordash").click( function(){
 const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
@@ -54,7 +54,7 @@ $("#question4").text('Whats Your Favorite Campus Animal?');
 });
 
 
-$("#turkey, #slug, #deer, #coyote, #koi").click( function(){
+$("#turkey, #slug, #deer, #coyote, #koi, #raven, #crow, #mountain-lion, #rats, #fat-squirrel").click( function(){
 const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
@@ -66,14 +66,24 @@ $("#question5").text('What / Where Is Your Favorite Study Spot?');
 });
 
 
-$("#mchenry, #sne, #dininghall, #nature, #page-smith, #empty-class, #no-study").click( function(){
+$("#mchenry, #sne, #dininghall, #nature, #page-smith, #empty-class, #no-study, #apt, #cafe, #off-campus").click( function(){
 const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
-$("#question05-options").show();
-$("#question04-options").hide();
-$("#question4").hide();
-$("#question5").text('What / Where Is Your Favorite Study Spot?');
+$("#question06-options").show();
+$("#question05-options").hide();
+$("#question5").hide();
+$("#question6").text('What Keeps You Up At Night?');
+
+});
+
+$("#video-games, #nothing, #with-friends, #mold, #noisy-dorm, #thoughts-existence, #going-out, #situation, #greening-out, #homework").click( function(){
+const college=$(this).attr("college");
+   collegeScores[college]=collegeScores[college]+1;
+   console.log(college);
+$("#").show();
+$("#question06-options").hide();
+$("#question6").hide();
 
 });
 
