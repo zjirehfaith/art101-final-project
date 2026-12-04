@@ -81,7 +81,9 @@ $("#video-games, #nothing, #with-friends, #mold, #noisy-dorm, #thoughts-existenc
 const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
-$("#").show();
+   let winner=collegeScores.indexOf(Math.max(...collegeScores));
+   console.log(winner);
+$("#college"+winner).show();
 $("#question06-options").hide();
 $("#question6").hide();
 
