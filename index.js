@@ -7,6 +7,7 @@ let collegeScores= [0,0,0,0,0,0,0,0,0,0];
 
 $("#start").click( function(){
 
+$("#bg-music")[0].play();
 $("#question01-options").show();
 $("#start-menu").hide();
 $("#title").hide();
