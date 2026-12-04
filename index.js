@@ -55,7 +55,7 @@ $("#question4").text('Whats Your Favorite Campus Animal?');
 });
 
 
-$("#turkey, #slug, #deer, #coyote, #koi, #raven, #crow, #mountain-lion, #rats, #fat-squirrel").click( function(){
+$("#turkey, #slug, #deer, #coyote, #koi, #raccoon, #crow, #mountain-lion, #rats, #fat-squirrel").click( function(){
 const college=$(this).attr("college");
    collegeScores[college]=collegeScores[college]+1;
    console.log(college);
