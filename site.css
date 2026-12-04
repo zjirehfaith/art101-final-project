@@ -10,6 +10,10 @@ body {
     text-align: center;
 }
 
+#bg-music {
+    display:none;
+}
+
 
 h1 {text-align: center;
     font-family: Marker Felt, fantasy;
@@ -19,19 +23,30 @@ button {
     background: #8cbc49;
     font-family: Marker Felt, fantasy;
     color: #4c6726;
-    font-size: 50px;
-    border-radius: 20px;
+    font-size: 65px;
+    border-radius: 35px;
     cursor: pointer;
     align-items: center;
     padding: 20px;
     left: 20%;
+    cursor: url(nanaslug.png), auto;
+    transition-duration: 0.2s;
+}
 
+/*/ box-shadow code borrowed from W3Schools; creates a shadow when cursor hovers over any button /*/
+/*/ transform scale borrowed from stackoverflow /*/
+
+button:hover {
+    color:#c7f784;
+    box-shadow:0 8px 16px 0 rgba(0,0,0,0.6);
+    transform: scale(1.1);
 }
 
 .controls {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px; }
+    gap: 10px;
+}
 
 #result {
     margin-top: 24px;
@@ -177,17 +192,4 @@ button {
 
 html {
     cursor: url(nanaslug.png), auto;
-}
-button { cursor: url(nanaslug.png), auto;
-}
-button {background-color:bisque;
-border:none;
-color:#8cbc49
-padding:15px 32px;
-text-align:center;
-text-decoration:none;
-display:inline-block;
-font-size:16px;
-margin:4px 2px;
-cursor:url(nanaslug.png);
 }
