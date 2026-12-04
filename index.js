@@ -4,7 +4,6 @@ let collegeScores= [0,0,0,0,0,0,0,0,0,0];
 
 // #second-stage { display: none; }
 
-
 $("#start").click( function(){
 
 $("#question01-options").show();
