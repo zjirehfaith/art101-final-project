@@ -171,42 +171,142 @@ button:hover {
 
 #college0 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(189, 0, 0)
 }
 
 #college1 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(1, 148, 164)
 }
 
 #college2 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(54, 34, 0)
 }
 
 #college3 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(0, 0, 0)
 }
 
 #college4 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(97, 0, 194)
 }
 
 #college5 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(1, 98, 1)
 }
 
 #college6 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(183, 167, 0)
 }
 
 #college7 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(211, 15, 168)
 }
 
 #college8 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(3, 6, 187)
 }
 
 #college9 {
     display: none;
+    background-color: rgba(234, 234, 203, 0.757);
+    font-size: 50%;
+    text-align: center;
+    border-radius: 35px;
+    padding: 20px;
+    left: 20%;
+    margin-top: 10%;
+    margin-left: 100px;
+    margin-right: 100px;
+    color: rgb(187, 64, 3)
 }
 
 html {
