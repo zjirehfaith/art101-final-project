@@ -14,6 +14,25 @@ body {
     display:none;
 }
 
+#start {
+    background: #8cbc49;
+    font-family: Marker Felt, fantasy;
+    color: #4c6726;
+    font-size: 90px;
+    border-radius: 35px;
+    cursor: pointer;
+    align-items: center;
+    padding: 20px;
+    left: 20%;
+    cursor: url(nanaslug.png), auto;
+}
+
+#start:hover {
+    color:#c7f784;
+    box-shadow:0 8px 16px 0 rgba(0,0,0,0.6);
+    transform: scale(1.1);
+    transition-duration: 0.2s;
+}
 
 h1 {text-align: center;
     font-family: Marker Felt, fantasy;
