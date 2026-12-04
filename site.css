@@ -177,10 +177,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(189, 0, 0)
+}
+
+#cowell-art {
+    width: 195px;
+    height: auto;
 }
 
 #college1 {
@@ -205,10 +210,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(54, 34, 0)
+}
+
+#crown-art {
+    width: 195px;
+    height: auto;
 }
 
 #college3 {
@@ -233,10 +243,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(97, 0, 194)
+}
+
+#porter-art {
+    width: 195px;
+    height: auto;
 }
 
 #college5 {
@@ -275,10 +290,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(211, 15, 168)
+}
+
+#rcc-art {
+    width: 195px;
+    height: auto;
 }
 
 #college8 {
