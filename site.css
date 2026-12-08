@@ -196,10 +196,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(1, 148, 164)
+}
+
+#stevenson-art {
+    width: 195px;
+    height: auto;
 }
 
 #college2 {
@@ -229,10 +234,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(0, 0, 0)
+}
+
+#merrill-art {
+    width: 195px;
+    height: auto;
 }
 
 #college4 {
@@ -262,10 +272,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(1, 98, 1)
+}
+
+#kresge-art {
+    width: 195px;
+    height: auto;
 }
 
 #college6 {
@@ -276,10 +291,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(183, 167, 0)
+}
+
+#oakes-art {
+    width: 195px;
+    height: auto;
 }
 
 #college7 {
@@ -309,10 +329,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(3, 6, 187)
+}
+
+#c9-art {
+    width: 195px;
+    height: auto;
 }
 
 #college9 {
@@ -323,10 +348,15 @@ button:hover {
     border-radius: 35px;
     padding: 20px;
     left: 20%;
-    margin-top: 10%;
+    margin-top: 50px;
     margin-left: 100px;
     margin-right: 100px;
     color: rgb(187, 64, 3)
+}
+
+#jrl-art {
+    width: 195px;
+    height: auto;
 }
 
 html {
